@@ -1,6 +1,8 @@
 
 import React, { useState } from "react";
 import ResourceExchange from "./pages/ResourceExchange.jsx";
+import HealthcareWorkspace from "./pages/HealthcareWorkspace.jsx";
+import "./styles/workspace.css";
 import { HeartHandshake, Truck, Package, CheckCircle, Clock, Activity } from "lucide-react";
 
 const initialTasks = [
@@ -52,7 +54,11 @@ export default function App() {
         </button>
         <button className={page === "resources" ? "nav active" : "nav"} onClick={() => setPage("resources")}>
           <Package size={18}/> Resource Exchange
-        </button>        <div className="sidebar-bottom">GLOBAL RESPONSE NETWORK<br/><span>PROTOTYPE • DEMO MODE</span></div>
+        </button>
+        <button className={page === "healthcare" ? "nav active" : "nav"} onClick={() => setPage("healthcare")}>
+          <Activity size={18}/> Healthcare & Appointments
+        </button>
+        <div className="sidebar-bottom">GLOBAL RESPONSE NETWORK<br/><span>PROTOTYPE • DEMO MODE</span></div>
       </aside>
 
       <main className="main">
@@ -63,7 +69,7 @@ export default function App() {
 
         <section className="welcome">
           <p className="eyebrow">GLOBAL HUMANITARIAN COMMAND NETWORK</p>
-          <h1>{page === "support" ? "Survivor Support" : page === "resources" ? "Resource Exchange" : "Mission Tracker"}</h1>
+          <h1>{page === "support" ? "Survivor Support" : page === "resources" ? "Resource Exchange" : page === "healthcare" ? "Healthcare & Appointments" : "Mission Tracker"}</h1>
           <p>Coordinating community assistance when it matters most.</p>
         </section>
 
@@ -73,7 +79,7 @@ export default function App() {
           <div className="stat-card"><span>TOTAL REQUESTS</span><strong>{tasks.length}</strong><small>Community requests</small></div>
         </section>
 
-        {page === "resources" ? <ResourceExchange /> : page === "support" ? (
+        {page === "healthcare" ? <HealthcareWorkspace /> : page === "resources" ? <ResourceExchange /> : page === "support" ? (
           <>
             <section className="panel">
               <div className="panel-heading">
