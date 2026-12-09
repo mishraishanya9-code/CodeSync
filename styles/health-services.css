@@ -1,0 +1,819 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap');
+
+.health-services-interface {
+  font-family: 'DM Sans', sans-serif;
+  color: #e8f5ee;
+  background: #061b17;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+.health-services-interface * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.health-services-interface {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+.health-services-interface {
+  min-width: 320px;
+  background: #061b17;
+}
+
+.health-services-interface a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.health-services-interface button, .health-services-interface a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.health-services-interface ::selection {
+  background: #1ca779;
+  color: white;
+}
+
+/* NAVBAR */
+
+.health-services-interface .navbar {
+  height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid #ffffff12;
+  background: rgba(5, 24, 20, 0.83);
+  backdrop-filter: blur(20px);
+}
+
+.health-services-interface .brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.health-services-interface .brand-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: #07845a;
+  color: white;
+  font-size: 21px;
+}
+
+.health-services-interface .brand-dot {
+  color: #36d6a0;
+  margin-left: -8px;
+}
+
+.health-services-interface .nav-links {
+  display: flex;
+  gap: 38px;
+  font-size: 13px;
+  color: #a8c2b5;
+}
+
+.health-services-interface .nav-links a, .health-services-interface .secondary-button {
+  transition: color 0.25s ease;
+}
+
+.health-services-interface .nav-links a:hover, .health-services-interface .secondary-button:hover {
+  color: #45dba9;
+}
+
+.health-services-interface .nav-button, .health-services-interface .primary-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  background: #087b55;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.health-services-interface .nav-button:hover, .health-services-interface .primary-button:hover {
+  background: #0ca574;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 35px #0ca57430;
+}
+
+/* HERO */
+
+.health-services-interface .hero-section {
+  min-height: 710px;
+  padding: 80px 8% 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+ background:
+  radial-gradient(ellipse at 75% 50%, #064e3b 0%, transparent 48%),
+  #031a16;
+}
+
+.health-services-interface .hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.23;
+  background-image: radial-gradient(#7af2c0 0.8px, transparent 0.8px);
+  background-size: 65px 65px;
+  mask-image: linear-gradient(to bottom, transparent, black, transparent);
+  animation: particle-drift 35s linear infinite;
+}
+
+@keyframes particle-drift {
+  from { background-position: 0 0; }
+  to { background-position: 130px 130px; }
+}
+
+.health-services-interface .ambient {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.14;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.health-services-interface .ambient-one {
+  background: #0bb982;
+  top: 10%;
+  right: 18%;
+}
+
+.health-services-interface .ambient-two {
+  background: #0757a0;
+  bottom: -20%;
+  left: 30%;
+}
+
+.health-services-interface .hero-content {
+  max-width: 590px;
+  position: relative;
+  z-index: 2;
+}
+
+.health-services-interface .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #55dca9;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.4px;
+}
+
+.health-services-interface .status-dot {
+  width: 8px;
+  height: 8px;
+  background: #28d69c;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px #28d69c25, 0 0 15px #28d69c;
+}
+
+.health-services-interface .hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 6vw, 83px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin: 30px 0 25px;
+  color: #e6fff3;
+}
+
+.health-services-interface .hero-content h1 span, .health-services-interface .section-heading h2 span, .health-services-interface .detail-text h2 span, .health-services-interface .intro-left h2 span, .health-services-interface .mission-section h2 span {
+  color: #45d6a0;
+}
+
+.health-services-interface .hero-content > p {
+  max-width: 470px;
+  color: #a2b9ae;
+  font-size: 15px;
+  line-height: 1.95;
+}
+
+.health-services-interface .hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 34px;
+}
+
+.health-services-interface .secondary-button {
+  color: #c0d4c9;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.health-services-interface .hero-note {
+  margin-top: 53px;
+  color: #819b8e;
+  font-size: 12px;
+}
+
+.health-services-interface .hero-note span {
+  color: #4cdda7;
+  margin-right: 8px;
+}
+
+/* 3D HEART */
+
+.health-services-interface .hero-visual {
+  min-height: 510px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.health-services-interface .heart-canvas {
+  width: 100%;
+  height: 480px;
+  cursor: grab;
+}
+
+.health-services-interface .heart-canvas:active {
+  cursor: grabbing;
+}
+
+.health-services-interface .visual-label {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #8cb8a4;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.health-services-interface .label-top {
+  top: 28px;
+  right: 6%;
+}
+
+.health-services-interface .label-bottom {
+  bottom: 15px;
+  left: 6%;
+}
+
+.health-services-interface .label-bottom > span {
+  color: #45d6a0;
+  font-size: 19px;
+}
+
+.health-services-interface .floating-card {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 19px;
+  border: 1px solid #a0eac52a;
+  border-radius: 14px;
+  background: rgba(12, 44, 34, 0.83);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 60px #00000045;
+}
+
+.health-services-interface .appointment-card {
+  right: -3%;
+  bottom: 105px;
+}
+
+.health-services-interface .health-card {
+  left: -4%;
+  top: 110px;
+}
+
+.health-services-interface .card-symbol, .health-services-interface .mini-pulse {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #0b7651;
+  color: #a4f8d3;
+  font-size: 22px;
+}
+
+.health-services-interface .floating-card strong, .health-services-interface .floating-card small {
+  display: block;
+}
+
+.health-services-interface .floating-card strong {
+  font-size: 11px;
+  color: #e7f7ee;
+}
+
+.health-services-interface .floating-card small {
+  color: #92b4a2;
+  font-size: 9px;
+  margin-top: 5px;
+}
+
+/* INTRO */
+
+.health-services-interface .intro-section {
+  padding: 110px 10%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 70px;
+  background: #0a211b;
+  border-top: 1px solid #ffffff0d;
+  border-bottom: 1px solid #ffffff0d;
+}
+
+.health-services-interface .intro-left h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.25;
+  margin-top: 25px;
+}
+
+.health-services-interface .intro-right {
+  border-left: 1px solid #39755a;
+  padding-left: 35px;
+}
+
+.health-services-interface .intro-right p {
+  color: #a2b9ae;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 12px 0;
+}
+
+/* SERVICES */
+
+.health-services-interface .services-section {
+  padding: 110px 8%;
+  background:
+    radial-gradient(ellipse at 50% 100%, #0b443130, transparent 60%),
+    #061b17;
+}
+
+.health-services-interface .section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 35px;
+  margin-bottom: 52px;
+}
+
+.health-services-interface .section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 4vw, 53px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin-top: 22px;
+}
+
+.health-services-interface .section-heading > p {
+  max-width: 330px;
+  color: #91aa9d;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.health-services-interface .service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.health-services-interface .service-card {
+  min-height: 325px;
+  padding: 30px;
+  background: linear-gradient(145deg, #102c23, #0a201a);
+  border: 1px solid #a3d9b51b;
+  border-radius: 17px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.health-services-interface .service-card:hover {
+  border-color: #38c99588;
+  box-shadow: 0 20px 55px #00a87818;
+}
+
+.health-services-interface .service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #719483;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.health-services-interface .service-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  background: #0e503b;
+  border: 1px solid #42d8a04a;
+  color: #6de8b6;
+  border-radius: 14px;
+  font-size: 24px;
+}
+
+.health-services-interface .service-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #e4f4e9;
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 35px;
+}
+
+.health-services-interface .service-card p {
+  color: #91aa9d;
+  font-size: 12px;
+  line-height: 1.9;
+  margin-top: 15px;
+}
+
+.health-services-interface .service-link {
+  display: inline-flex;
+  gap: 13px;
+  margin-top: 27px;
+  color: #55dca9;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* DETAIL SECTIONS */
+
+.health-services-interface .detail-section {
+  padding: 100px 10%;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 100px;
+  background: #0a211b;
+  border-top: 1px solid #ffffff0b;
+  overflow: hidden;
+}
+
+.health-services-interface .detail-section.reverse {
+  grid-template-columns: 0.9fr 1fr;
+  background: #071d17;
+}
+
+.health-services-interface .detail-section.reverse .detail-text {
+  order: 2;
+}
+
+.health-services-interface .detail-section.reverse .info-panel {
+  order: 1;
+}
+
+.health-services-interface .detail-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 62px);
+  line-height: 1.14;
+  font-weight: 400;
+  margin: 24px 0;
+}
+
+.health-services-interface .detail-text > p {
+  max-width: 450px;
+  color: #9cb5a8;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 28px;
+}
+
+.health-services-interface .outline-button {
+  display: inline-flex;
+  padding: 13px 19px;
+  border: 1px solid #40c99680;
+  border-radius: 8px;
+  color: #70e5b6;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.health-services-interface .outline-button:hover {
+  background: #0c684a;
+  color: white;
+}
+
+/* FLOATING INFORMATION PANELS */
+
+.health-services-interface .info-panel {
+  padding: 30px;
+  border: 1px solid #a1e8c329;
+  border-radius: 19px;
+  background: linear-gradient(145deg, #12392cdd, #0a251ddd);
+  backdrop-filter: blur(22px);
+  box-shadow: 0 25px 75px #00000035;
+  animation: panel-float 7s ease-in-out infinite;
+}
+
+@keyframes panel-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.health-services-interface .panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #ffffff14;
+  color: #b3d2c1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.health-services-interface .live-indicator {
+  color: #52d9a7;
+  font-size: 9px;
+}
+
+.health-services-interface .panel-stat {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 0;
+  border-bottom: 1px solid #ffffff10;
+}
+
+.health-services-interface .panel-stat:last-child {
+  border-bottom: none;
+}
+
+.health-services-interface .panel-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #0b6849;
+  color: #a2f5d0;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.health-services-interface .panel-stat strong, .health-services-interface .panel-stat small {
+  display: block;
+}
+
+.health-services-interface .panel-stat strong {
+  color: #e2f3e9;
+  font-size: 13px;
+}
+
+.health-services-interface .panel-stat small {
+  color: #91ad9d;
+  font-size: 10px;
+  margin-top: 6px;
+}
+
+.health-services-interface .blood-highlight {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 23px 15px;
+  margin-top: 20px;
+  border-radius: 12px;
+  background: #d54a4a12;
+  border: 1px solid #d54a4a30;
+}
+
+.health-services-interface .blood-highlight > span {
+  font-size: 28px;
+  color: #ff9292;
+}
+
+.health-services-interface .blood-highlight strong, .health-services-interface .blood-highlight small {
+  display: block;
+}
+
+.health-services-interface .blood-highlight strong {
+  color: #f1e9e8;
+  font-size: 13px;
+}
+
+.health-services-interface .blood-highlight small {
+  color: #b9a4a2;
+  font-size: 10px;
+  margin-top: 6px;
+}
+
+/* MISSION */
+
+.health-services-interface .mission-section {
+  position: relative;
+  overflow: hidden;
+  padding: 125px 20px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 100%, #0d6646a0, transparent 65%),
+    #071e18;
+}
+
+.health-services-interface .mission-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: #13b67c;
+  filter: blur(150px);
+  opacity: 0.12;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+}
+
+.health-services-interface .mission-section > div:last-child {
+  position: relative;
+  z-index: 1;
+}
+
+.health-services-interface .mission-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 27px 0;
+}
+
+.health-services-interface .mission-section > div > p {
+  max-width: 480px;
+  margin: 0 auto 33px;
+  color: #a0b9ab;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* FOOTER */
+
+.health-services-interface .footer {
+  padding: 30px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #04140f;
+  border-top: 1px solid #ffffff12;
+}
+
+.health-services-interface .footer > span {
+  color: #789184;
+  font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .health-services-interface .hero-section {
+    grid-template-columns: 1fr;
+    padding-top: 75px;
+  }
+
+  .health-services-interface .hero-content {
+    margin: auto;
+    width: 100%;
+  }
+
+  .health-services-interface .hero-visual {
+    margin-top: 30px;
+  }
+
+  .health-services-interface .intro-section, .health-services-interface .detail-section, .health-services-interface .detail-section.reverse {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .health-services-interface .detail-section.reverse .detail-text, .health-services-interface .detail-section.reverse .info-panel {
+    order: initial;
+  }
+
+  .health-services-interface .service-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .health-services-interface .section-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .health-services-interface .navbar {
+    padding: 0 5%;
+    height: 70px;
+  }
+
+  .health-services-interface .nav-links {
+    display: none;
+  }
+
+  .health-services-interface .nav-button {
+    padding: 11px 13px;
+    font-size: 11px;
+  }
+
+  .health-services-interface .hero-section {
+    padding: 65px 6%;
+  }
+
+  .health-services-interface .hero-content h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .health-services-interface .hero-visual {
+    min-height: 360px;
+  }
+
+  .health-services-interface .heart-canvas {
+    height: 350px;
+  }
+
+  .health-services-interface .health-card {
+    left: -2%;
+    top: 35px;
+  }
+
+  .health-services-interface .appointment-card {
+    right: -2%;
+    bottom: 45px;
+  }
+
+  .health-services-interface .floating-card {
+    padding: 11px;
+  }
+
+  .health-services-interface .floating-card strong {
+    font-size: 9px;
+  }
+
+  .health-services-interface .floating-card small {
+    font-size: 8px;
+  }
+
+  .health-services-interface .intro-section, .health-services-interface .services-section, .health-services-interface .detail-section, .health-services-interface .detail-section.reverse {
+    padding: 75px 6%;
+  }
+
+  .health-services-interface .intro-right {
+    padding-left: 20px;
+  }
+
+  .health-services-interface .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .health-services-interface .service-card {
+    min-height: 280px;
+  }
+
+  .health-services-interface .info-panel {
+    padding: 20px;
+  }
+
+  .health-services-interface .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .health-services-interface *, .health-services-interface *::before, .health-services-interface *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

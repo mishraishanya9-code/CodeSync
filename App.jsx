@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import ResourceExchange from "./pages/ResourceExchange.jsx";
 import HealthcareWorkspace from "./pages/HealthcareWorkspace.jsx";
+import HealthServicesInterface from "./pages/HealthServicesInterface.jsx";
 import "./styles/workspace.css";
 import { HeartHandshake, Truck, Package, CheckCircle, Clock, Activity } from "lucide-react";
 
@@ -55,6 +56,9 @@ export default function App() {
         <button className={page === "resources" ? "nav active" : "nav"} onClick={() => setPage("resources")}>
           <Package size={18}/> Resource Exchange
         </button>
+        <button className={page === "interface" ? "nav active" : "nav"} onClick={() => setPage("interface")}>
+          <HeartHandshake size={18}/> Care Services Home
+        </button>
         <button className={page === "healthcare" ? "nav active" : "nav"} onClick={() => setPage("healthcare")}>
           <Activity size={18}/> Healthcare & Appointments
         </button>
@@ -69,7 +73,7 @@ export default function App() {
 
         <section className="welcome">
           <p className="eyebrow">GLOBAL HUMANITARIAN COMMAND NETWORK</p>
-          <h1>{page === "support" ? "Survivor Support" : page === "resources" ? "Resource Exchange" : page === "healthcare" ? "Healthcare & Appointments" : "Mission Tracker"}</h1>
+          <h1>{page === "support" ? "Survivor Support" : page === "interface" ? "Care Services Home" : page === "resources" ? "Resource Exchange" : page === "healthcare" ? "Healthcare & Appointments" : "Mission Tracker"}</h1>
           <p>Coordinating community assistance when it matters most.</p>
         </section>
 
@@ -79,7 +83,7 @@ export default function App() {
           <div className="stat-card"><span>TOTAL REQUESTS</span><strong>{tasks.length}</strong><small>Community requests</small></div>
         </section>
 
-        {page === "healthcare" ? <HealthcareWorkspace /> : page === "resources" ? <ResourceExchange /> : page === "support" ? (
+        {page === "interface" ? <div className="health-services-interface"><HealthServicesInterface /></div> : page === "healthcare" ? <div className="healthcare-workspace-scope"><HealthcareWorkspace /></div> : page === "resources" ? <ResourceExchange /> : page === "support" ? (
           <>
             <section className="panel">
               <div className="panel-heading">

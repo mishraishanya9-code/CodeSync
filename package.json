@@ -7,9 +7,13 @@
         "dev": "vite --host 0.0.0.0"
     },
     "dependencies": {
+        "@react-three/drei": "^10.7.9",
+        "@react-three/fiber": "^9.8.2",
         "lucide-react": "*",
+        "motion": "^15.0.2",
         "react": "*",
         "react-dom": "*",
+        "three": "^0.187.0",
         "vite": "^8.4.2"
     }
 }
