@@ -66,12 +66,12 @@ export default function App() {
       </aside>
 
       <main className="main">
-        <header className="topbar">
+        {page !== "interface" && <header className="topbar">
           <div><span className="live-dot"></span> NETWORK STATUS: OPERATIONAL</div>
           <span className="user-tag">VOLUNTEER PORTAL</span>
-        </header>
+        </header>}
 
-        <section className="welcome">
+        {page !== "interface" && <><section className="welcome">
           <p className="eyebrow">GLOBAL HUMANITARIAN COMMAND NETWORK</p>
           <h1>{page === "support" ? "Survivor Support" : page === "interface" ? "Care Services Home" : page === "resources" ? "Resource Exchange" : page === "healthcare" ? "Healthcare & Appointments" : "Mission Tracker"}</h1>
           <p>Coordinating community assistance when it matters most.</p>
@@ -81,7 +81,7 @@ export default function App() {
           <div className="stat-card"><span>ACTIVE CASES</span><strong>{active}</strong><small>Awaiting resolution</small></div>
           <div className="stat-card"><span>COMPLETED MISSIONS</span><strong>{completed}</strong><small>Successfully resolved</small></div>
           <div className="stat-card"><span>TOTAL REQUESTS</span><strong>{tasks.length}</strong><small>Community requests</small></div>
-        </section>
+        </section></>}
 
         {page === "interface" ? <div className="health-services-interface"><HealthServicesInterface /></div> : page === "healthcare" ? <div className="healthcare-workspace-scope"><HealthcareWorkspace /></div> : page === "resources" ? <ResourceExchange /> : page === "support" ? (
           <>
@@ -138,7 +138,7 @@ export default function App() {
           </section>
         )}
 
-        <footer>DOOMSDAY NETWORK · HUMANITY FIRST · DEMO DATA ONLY</footer>
+        {page !== "interface" && (<footer>DOOMSDAY NETWORK · HUMANITY FIRST · DEMO DATA ONLY</footer>) }
       </main>
     </div>
   );
