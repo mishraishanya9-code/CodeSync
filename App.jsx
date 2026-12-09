@@ -47,20 +47,20 @@ export default function App() {
       <aside className="sidebar">
         <div className="brand"><span>✦</span> DOOMSDAY</div>
         <p className="side-label">HUMANITARIAN NETWORK</p>
-        <button className={page === "support" ? "nav active" : "nav"} onClick={() => setPage("support")}>
-          <HeartHandshake size={18}/> Survivor Support
-        </button>
-        <button className={page === "missions" ? "nav active" : "nav"} onClick={() => setPage("missions")}>
-          <Activity size={18}/> Mission Tracker
-        </button>
-        <button className={page === "resources" ? "nav active" : "nav"} onClick={() => setPage("resources")}>
-          <Package size={18}/> Resource Exchange
-        </button>
         <button className={page === "interface" ? "nav active" : "nav"} onClick={() => setPage("interface")}>
           <HeartHandshake size={18}/> Care Services Home
         </button>
         <button className={page === "healthcare" ? "nav active" : "nav"} onClick={() => setPage("healthcare")}>
           <Activity size={18}/> Healthcare & Appointments
+        </button>
+        <button className={page === "resources" ? "nav active" : "nav"} onClick={() => setPage("resources")}>
+          <Package size={18}/> Resource Exchange
+        </button>
+        <button className={page === "support" ? "nav active" : "nav"} onClick={() => setPage("support")}>
+          <HeartHandshake size={18}/> Survivor Support
+        </button>
+        <button className={page === "missions" ? "nav active" : "nav"} onClick={() => setPage("missions")}>
+          <Activity size={18}/> Mission Tracker
         </button>
         <div className="sidebar-bottom">GLOBAL RESPONSE NETWORK<br/><span>PROTOTYPE • DEMO MODE</span></div>
       </aside>
